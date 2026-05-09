@@ -1,0 +1,34 @@
+# Hi, I'm Spencer Marcu 👋🎸
+
+> American singer-songwriter crafting music from the heart.
+
+---
+
+## 🎵 About Me
+
+- 🎤 Singer-songwriter passionate about authentic storytelling through music
+- 🎸 Guitarist with a love for a wide range of styles and genres
+- 🎛️ Producer who enjoys shaping sound from the ground up
+- 🌎 Based in the United States
+
+---
+
+## 🛠️ Skills & Craft
+
+| Skill | Description |
+|-------|-------------|
+| 🎤 Vocals | Lead vocals, harmonies, and vocal production |
+| 🎸 Guitar | Acoustic & electric — rhythm and lead |
+| 🎛️ Production | Songwriting, arranging, recording, and mixing |
+
+---
+
+## 📬 Connect with Me
+
+- 🐙 GitHub: [@SpencerMarcu](https://github.com/SpencerMarcu)
+
+Feel free to explore my repositories and reach out for collaboration opportunities!
+
+---
+
+*This repository serves as my GitHub profile and showcase of my work.*
